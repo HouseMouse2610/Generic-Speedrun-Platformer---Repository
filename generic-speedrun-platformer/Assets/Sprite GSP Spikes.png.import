@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cne5daepp4tk0"
-path="res://.godot/imported/Sprite Scarf 1.png-5a715badd5931316e957208e33d518fc.ctex"
+uid="uid://cyit3cmjlwo5"
+path="res://.godot/imported/Sprite GSP Spikes.png-7d992159885093e991684693ac5da65d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprite Scarf 1.png"
-dest_files=["res://.godot/imported/Sprite Scarf 1.png-5a715badd5931316e957208e33d518fc.ctex"]
+source_file="res://Assets/Sprite GSP Spikes.png"
+dest_files=["res://.godot/imported/Sprite GSP Spikes.png-7d992159885093e991684693ac5da65d.ctex"]
 
 [params]
 
